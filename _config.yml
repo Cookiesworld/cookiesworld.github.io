@@ -21,7 +21,7 @@
 title: Cookiesworld musings
 email: site@cookiesworld.co.uk
 description: >- # this means to ignore newlines until "baseurl:"
-  This is a portfolio site 
+  Thoughts on .NET, Azure and software engineering from a Manchester-based senior developer.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://blog.cookiesworld.co.uk" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: cookiesworld
